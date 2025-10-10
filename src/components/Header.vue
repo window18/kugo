@@ -22,34 +22,36 @@
           />
         </div>
       </div>
-      <div
-        class="absolute right-0 top-[60px] z-10 h-[256px] w-[247px] rounded-md bg-white shadow-xl"
-        v-if="isNumOpen"
-      >
-        <div class="w-full border-b border-gray-200 py-[15px] pl-[20px]">
-          <div class="flex flex-col gap-[2px]">
-            <span class="font-regular text-[12px] text-gray-600"
-              >Сервисный центр</span
-            >
-            <span>+ 7 (499) 350 76 92</span>
+      <div v-if="isNumOpen" class="fixed inset-0 z-10" @click="isNumOpen = false">
+        <div
+          class="fixed right-[10px] top-[60px] h-[256px] w-[247px] rounded-md bg-white shadow-xl"
+          @click.stop
+        >
+          <div class="w-full border-b border-gray-200 py-[15px] pl-[20px]">
+            <div class="flex flex-col gap-[2px]">
+              <span class="font-regular text-[12px] text-gray-600"
+                >Сервисный центр</span
+              >
+              <span>+ 7 (499) 350 76 92</span>
+            </div>
           </div>
-        </div>
-        <div class="w-full border-b border-gray-200 py-[15px] pl-[20px]">
-          <div class="flex flex-col gap-[2px]">
-            <span class="font-regular text-[12px] text-gray-600"
-              >Оптовый отдел</span
-            >
-            <span>+7 (499) 281-64-52</span>
-            <span class="font-regular text-[12px]">пн-сб 10:00 - 19:00</span>
+          <div class="w-full border-b border-gray-200 py-[15px] pl-[20px]">
+            <div class="flex flex-col gap-[2px]">
+              <span class="font-regular text-[12px] text-gray-600"
+                >Оптовый отдел</span
+              >
+              <span>+7 (499) 281-64-52</span>
+              <span class="font-regular text-[12px]">пн-сб 10:00 - 19:00</span>
+            </div>
           </div>
-        </div>
-        <div class="w-full py-[15px] pl-[20px]">
-          <div class="flex flex-col gap-[2px]">
-            <span class="font-regular text-[12px] text-gray-600"
-              >Отдел рекламаций и претензий</span
-            >
-            <span>+7 (499) 350-76-92</span>
-            <span class="font-regular text-[12px]">пн-сб 10:00 - 19:00</span>
+          <div class="w-full py-[15px] pl-[20px]">
+            <div class="flex flex-col gap-[2px]">
+              <span class="font-regular text-[12px] text-gray-600"
+                >Отдел рекламаций и претензий</span
+              >
+              <span>+7 (499) 350-76-92</span>
+              <span class="font-regular text-[12px]">пн-сб 10:00 - 19:00</span>
+            </div>
           </div>
         </div>
       </div>
@@ -77,8 +79,10 @@
 
         <span class="absolute bottom-[10px] right-[15px]" @click="isOpenCategory = !isOpenCategory">Каталог</span>
       </button> 
-      <div v-if="isOpenCategory" class="shadow-2xl w-[652px] h-[242px] absolute top-[65px] bg-white z-10 left-[130px]">
-        <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, molestias!</span>
+      <div v-if="isOpenCategory" class="fixed inset-0 z-10" @click="isOpenCategory = false">
+        <div class="shadow-2xl w-[652px] h-[242px] fixed top-[120px] bg-white left-[130px]" @click.stop>
+          <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, molestias!</span>
+        </div>
       </div>  
       <div
         class="search-bar relative flex h-[40px] w-[760px] items-center rounded border-2 border-[#6F73EE]"
@@ -114,13 +118,10 @@
           >Корзина</span
         >
       </div>
-      <div
-        v-if="isOpen"
-        class="absolute right-[55px] top-[50px] z-10"
-        @click.self="isOpen = false"
-      >
+      <div v-if="isOpen" class="fixed inset-0 z-10" @click="isOpen = false">
         <div
-          class="relative inset-0 h-[335px] w-[305px] rounded-xl bg-black bg-white shadow"
+          class="fixed right-[55px] top-[120px] h-[335px] w-[305px] rounded-xl bg-white shadow"
+          @click.stop
         >
           <div class="flex h-[55px] w-full items-center bg-[#F4F7FB]">
             <div class="flex w-full justify-between px-[20px]">
