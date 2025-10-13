@@ -16,11 +16,18 @@
             <button class="mr-[10px]">5</button>
             <img src="../img/pagination.svg" alt="" class="rotate-180">
         </div>
-        <div class="absolute w-[315px] h-[65px]">
-
+        <div class="absolute w-[315px] h-[65px] top-[260px] left-[550px]">
+          <div class="w-[207px] h-[45px] border rounded-md cursor-pointer backdrop-blur-sm bg-white/30 flex items-center py-[13px]">
+            <img class="mx-[10px]" src="../img/strum.png" alt="">
+            <span class="font-medium text-[14px]">Тест-драйв и обучение</span>
+          </div>
+          <button class="uppercase bg-white text-[#6F73EE] rounded-md w-[93px] h-[25px] text-[12px] z-10 absolute left-[97px] top-[38px] font-medium">бесплатно</button>
+          <div class="flex">
+            <span class="top-[15px] left-[198px] absolute  w-[16px] h-[16px] bg-[#6F73EE] block border-2 border-white rounded-full"></span>
+            <span class="absolute left-[212px] top-[24px] w-[100px] h-[1px] border border-white border-dashed rotate-[3deg]"></span>
+            <span class="top-[19px] left-[298px] absolute w-[16px] h-[16px] bg-[#6F73EE] block border-2 border-white rounded-full"></span>
+          </div>
         </div>
-
-
     </div>
   </div>
 <!-- . -->
